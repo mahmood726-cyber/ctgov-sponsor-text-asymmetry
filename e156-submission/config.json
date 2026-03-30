@@ -1,0 +1,57 @@
+{
+  "title": "CT.gov Sponsor Text Asymmetry",
+  "slug": "ctgov-sponsor-text-asymmetry",
+  "author": "Mahmood Ahmad",
+  "date": "2026-03-29",
+  "path": "C:\\Projects\\ctgov-sponsor-text-asymmetry",
+  "type": "methods",
+  "primary_estimand": "Net description-vs-endpoint asymmetry among older studies, defined as description-only gaps minus primary-only gaps",
+  "summary": "A standalone E156 project on which named sponsors show the biggest imbalance between missing broad study narratives and missing endpoint-only text.",
+  "body": "Which named sponsors show the biggest imbalance between missing detailed descriptions and missing primary-outcome-only text in older CT.gov records? We analysed 249,507 eligible older closed interventional studies from the March 29, 2026 full-registry snapshot and ranked sponsors with at least 100 studies. We compared description-only gaps against primary-only gaps and defined net text asymmetry as description-only minus primary-only counts. Eli Lilly and Company led the sponsor text-asymmetry table at 1,021 net description-only gaps, followed by GlaxoSmithKline at 1,006, Pfizer at 948, and Boehringer Ingelheim at 841. Johnson and Johnson Vision Care had the highest large-sponsor asymmetry rate at 93.4 percentage points, while Industry reached 18,009 net description-only gaps and NIH flipped negative at minus 1,189. The asymmetry lens shows where the broad study narrative disappears much more often than the endpoint sentence, producing text-thin registry pages. Positive asymmetry does not by itself prove concealment; it shows which field disappears more often inside public registry records overall.",
+  "sentences": [
+    {
+      "role": "Question",
+      "text": "Which named sponsors show the biggest imbalance between missing detailed descriptions and missing primary-outcome-only text in older CT.gov records?"
+    },
+    {
+      "role": "Dataset",
+      "text": "We analysed 249,507 eligible older closed interventional studies from the March 29, 2026 full-registry snapshot and ranked sponsors with at least 100 studies."
+    },
+    {
+      "role": "Method",
+      "text": "We compared description-only gaps against primary-only gaps and defined net text asymmetry as description-only minus primary-only counts."
+    },
+    {
+      "role": "Primary result",
+      "text": "Eli Lilly and Company led the sponsor text-asymmetry table at 1,021 net description-only gaps, followed by GlaxoSmithKline at 1,006, Pfizer at 948, and Boehringer Ingelheim at 841."
+    },
+    {
+      "role": "Secondary result",
+      "text": "Johnson and Johnson Vision Care had the highest large-sponsor asymmetry rate at 93.4 percentage points, while Industry reached 18,009 net description-only gaps and NIH flipped negative at minus 1,189."
+    },
+    {
+      "role": "Interpretation",
+      "text": "The asymmetry lens shows where the broad study narrative disappears much more often than the endpoint sentence, producing text-thin registry pages."
+    },
+    {
+      "role": "Boundary",
+      "text": "Positive asymmetry does not by itself prove concealment; it shows which field disappears more often inside public registry records overall."
+    }
+  ],
+  "notes": {
+    "app": "CT.gov Sponsor Text Asymmetry dashboard",
+    "data": "249,507 eligible older closed interventional studies with description-only, primary-only, and net text-asymmetry summaries",
+    "code": "https://github.com/mahmood726-cyber/ctgov-sponsor-text-asymmetry",
+    "doi": "",
+    "version": "1.0.0",
+    "date": "2026-03-29",
+    "validation": "FULL REGISTRY RUN"
+  },
+  "affiliation": "Tahir Heart Institute",
+  "email": "author@example.com",
+  "references": [
+    "ClinicalTrials.gov API v2. National Library of Medicine. Accessed March 29, 2026.",
+    "DeVito NJ, Bacon S, Goldacre B. Compliance with legal requirement to report clinical trial results on ClinicalTrials.gov: a cohort study. Lancet. 2020;395(10221):361-369.",
+    "Zarin DA, Tse T, Williams RJ, Carr S. Trial reporting in ClinicalTrials.gov. N Engl J Med. 2016;375(20):1998-2004."
+  ]
+}
